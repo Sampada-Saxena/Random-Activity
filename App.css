@@ -1,0 +1,76 @@
+/* Main layout */
+body {
+  margin: 0;
+  padding: 0;
+  background: #f0f2f5;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Dropdown */
+select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+/* Card box */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+  margin-top: 20px;
+}
+
+/* Text styles */
+h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.info {
+  font-size: 17px;
+  margin: 8px 0;
+  color: #444;
+}
+
+.loading {
+  color: #666;
+  font-style: italic;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+/* Button styling */
+button {
+  margin-top: 15px;
+  padding: 10px 16px;
+  border: none;
+  color: white;
+  background: #007bff;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #005fcc;
+}
+
+button:disabled {
+  background: #9ab9ff;
+  cursor: not-allowed;
+}
